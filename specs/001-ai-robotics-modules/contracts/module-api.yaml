@@ -1,0 +1,162 @@
+# API Contract: Module Management
+
+## Module Creation Endpoint
+**POST** `/api/modules`
+
+### Request
+```json
+{
+  "name": "ROS 2 Fundamentals",
+  "description": "Introduction to ROS 2 including nodes, topics, and URDF",
+  "learningObjectives": [
+    "Understand ROS 2 architecture",
+    "Create ROS 2 nodes and topics",
+    "Define robot models using URDF"
+  ],
+  "duration": 2,
+  "prerequisites": [],
+  "topics": [
+    "ROS 2 nodes",
+    "ROS 2 topics",
+    "URDF modeling"
+  ],
+  "assessmentMethods": [
+    "Practical exercises",
+    "Code review"
+  ],
+  "codeExamples": [
+    "example-ros2-publisher",
+    "example-ros2-subscriber",
+    "example-urdf-model"
+  ]
+}
+```
+
+### Response (Success)
+```json
+{
+  "id": "module-001",
+  "name": "ROS 2 Fundamentals",
+  "description": "Introduction to ROS 2 including nodes, topics, and URDF",
+  "learningObjectives": [
+    "Understand ROS 2 architecture",
+    "Create ROS 2 nodes and topics",
+    "Define robot models using URDF"
+  ],
+  "duration": 2,
+  "prerequisites": [],
+  "topics": [
+    "ROS 2 nodes",
+    "ROS 2 topics",
+    "URDF modeling"
+  ],
+  "assessmentMethods": [
+    "Practical exercises",
+    "Code review"
+  ],
+  "codeExamples": [
+    "example-ros2-publisher",
+    "example-ros2-subscriber",
+    "example-urdf-model"
+  ],
+  "createdAt": "2025-06-13T10:00:00Z",
+  "updatedAt": "2025-06-13T10:00:00Z"
+}
+```
+
+## Get Module Endpoint
+**GET** `/api/modules/{id}`
+
+### Response (Success)
+```json
+{
+  "id": "module-001",
+  "name": "ROS 2 Fundamentals",
+  "description": "Introduction to ROS 2 including nodes, topics, and URDF",
+  "learningObjectives": [
+    "Understand ROS 2 architecture",
+    "Create ROS 2 nodes and topics",
+    "Define robot models using URDF"
+  ],
+  "duration": 2,
+  "prerequisites": [],
+  "topics": [
+    "ROS 2 nodes",
+    "ROS 2 topics",
+    "URDF modeling"
+  ],
+  "assessmentMethods": [
+    "Practical exercises",
+    "Code review"
+  ],
+  "codeExamples": [
+    "example-ros2-publisher",
+    "example-ros2-subscriber",
+    "example-urdf-model"
+  ],
+  "createdAt": "2025-06-13T10:00:00Z",
+  "updatedAt": "2025-06-13T10:00:00Z"
+}
+```
+
+## List Modules Endpoint
+**GET** `/api/modules`
+
+### Response (Success)
+```json
+{
+  "modules": [
+    {
+      "id": "module-001",
+      "name": "ROS 2 Fundamentals",
+      "description": "Introduction to ROS 2 including nodes, topics, and URDF",
+      "duration": 2,
+      "createdAt": "2025-06-13T10:00:00Z",
+      "updatedAt": "2025-06-13T10:00:00Z"
+    }
+  ],
+  "total": 1,
+  "page": 1,
+  "limit": 10
+}
+```
+
+## Exercise Creation Endpoint
+**POST** `/api/exercises`
+
+### Request
+```json
+{
+  "title": "Create a ROS 2 Publisher Node",
+  "description": "Students will create a publisher node that publishes messages to a topic",
+  "moduleId": "module-001",
+  "difficultyLevel": "Beginner",
+  "estimatedTime": 3,
+  "instructions": "Follow the steps to create a publisher node...",
+  "expectedOutput": "A working ROS 2 publisher node",
+  "resources": [
+    "ros2-tutorial-link",
+    "sample-code-link"
+  ]
+}
+```
+
+### Response (Success)
+```json
+{
+  "id": "exercise-001",
+  "title": "Create a ROS 2 Publisher Node",
+  "description": "Students will create a publisher node that publishes messages to a topic",
+  "moduleId": "module-001",
+  "difficultyLevel": "Beginner",
+  "estimatedTime": 3,
+  "instructions": "Follow the steps to create a publisher node...",
+  "expectedOutput": "A working ROS 2 publisher node",
+  "resources": [
+    "ros2-tutorial-link",
+    "sample-code-link"
+  ],
+  "createdAt": "2025-06-13T10:00:00Z",
+  "updatedAt": "2025-06-13T10:00:00Z"
+}
+```
